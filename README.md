@@ -1,3 +1,3 @@
 ### Hi there 👋
 
-I'm Łukasz, you can find more bout me on https://bondarewicz.com
+I'm Łukasz, you can find more about me on https://bondarewicz.com
